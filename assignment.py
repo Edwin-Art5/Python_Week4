@@ -2,9 +2,6 @@
 # This program demonstrates reading, processing, and writing files with proper error handling
 
 def main():
-    """
-    Main function that orchestrates the file handling process
-    """
     print("=" * 60)
     print("FILE READ & WRITE CHALLENGE 🖋️")
     print("=" * 60)
@@ -28,10 +25,6 @@ def main():
     print("=" * 60)
 
 def get_valid_filename():
-    """
-    Prompts the user for a filename and validates input
-    Returns a valid filename
-    """
     while True:
         filename = input("\nPlease enter the filename to read (e.g., input.txt): ").strip()
         
@@ -50,10 +43,6 @@ def get_valid_filename():
         return filename
 
 def read_file_safely(filename):
-    """
-    Attempts to read a file with comprehensive error handling
-    Returns file content if successful, None otherwise
-    """
     try:
         # Try to open and read the file
         with open(filename, 'r') as file:
@@ -90,10 +79,6 @@ def read_file_safely(filename):
     return None
 
 def process_content(content):
-    """
-    Processes the file content: counts words and converts to uppercase
-    Returns processed content and word count
-    """
     # Count words by splitting the content
     words = content.split()
     word_count = len(words)
@@ -107,9 +92,6 @@ def process_content(content):
     return uppercase_content, word_count
 
 def write_output_file(content, word_count):
-    """
-    Writes the processed content to an output file
-    """
     output_filename = "output.txt"
     
     try:
